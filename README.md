@@ -2,7 +2,7 @@
 
 Pulls people, accounts and cloud assets from an identity provider (Auth0), GitHub and AWS into one DuckDB database. It then runs five checks that only work because the data is joined. One example: a GitHub org admin with no matching active employee.
 
-![Dashboard](docs/dashboard.jpg)
+![Dashboard](docs/dashboard.png)
 
 ## The job and the requirement it proves
 

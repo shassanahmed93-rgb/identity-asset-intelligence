@@ -1,0 +1,30 @@
+{
+  "_comment": "Fictional GitHub org snapshot. Same shape the live collector builds from /orgs/{org}/members?role=admin|member, ?filter=2fa_disabled and /orgs/{org}/outside_collaborators.",
+  "org": "kestrel-labs",
+  "admins": [
+    {"login": "amara-okafor", "id": 7100001, "type": "User", "site_admin": false},
+    {"login": "dreyes-dev", "id": 7100002, "type": "User", "site_admin": false},
+    {"login": "mbell", "id": 7100004, "type": "User", "site_admin": false},
+    {"login": "gracek-sales", "id": 7100007, "type": "User", "site_admin": false},
+    {"login": "hweiss", "id": 7100009, "type": "User", "site_admin": false},
+    {"login": "deploy-bot-legacy", "id": 7100099, "type": "User", "site_admin": false}
+  ],
+  "members": [
+    {"login": "priya-n", "id": 7100003, "type": "User", "site_admin": false},
+    {"login": "sofia-lq", "id": 7100005, "type": "User", "site_admin": false},
+    {"login": "leo-martins", "id": 7100008, "type": "User", "site_admin": false},
+    {"login": "omar-h", "id": 7100010, "type": "User", "site_admin": false},
+    {"login": "ravi-shah", "id": 7100012, "type": "User", "site_admin": false},
+    {"login": "ebrooks-sre", "id": 7100013, "type": "User", "site_admin": false},
+    {"login": "mei-t", "id": 7100014, "type": "User", "site_admin": false},
+    {"login": "jweber-ml", "id": 7100015, "type": "User", "site_admin": false},
+    {"login": "nfischer", "id": 7100017, "type": "User", "site_admin": false},
+    {"login": "lmoreau", "id": 7100019, "type": "User", "site_admin": false},
+    {"login": "aisha-grc", "id": 7100020, "type": "User", "site_admin": false},
+    {"login": "ghost-octo-99", "id": 7100098, "type": "User", "site_admin": false}
+  ],
+  "two_factor_disabled": ["gracek-sales", "ghost-octo-99"],
+  "outside_collaborators": [
+    {"login": "vendor-acme-dev", "id": 7100200, "type": "User", "site_admin": false}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "_comment": "Fictional AWS resource inventory. Same shape as resourcegroupstaggingapi:GetResources (ResourceTagMappingList).",
+  "ResourceTagMappingList": [
+    {"ResourceARN": "arn:aws:s3:::kestrel-prod-data", "Tags": [{"Key": "owner", "Value": "amara.okafor@kestrel.example"}, {"Key": "env", "Value": "prod"}, {"Key": "data-class", "Value": "confidential"}]},
+    {"ResourceARN": "arn:aws:s3:::kestrel-ml-scratch", "Tags": [{"Key": "owner", "Value": "leo.martins@kestrel.example"}, {"Key": "env", "Value": "dev"}]},
+    {"ResourceARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0a1b2c3d4e5f60001", "Tags": [{"Key": "Name", "Value": "api-worker-1"}, {"Key": "owner", "Value": "priya.natarajan@kestrel.example"}, {"Key": "env", "Value": "prod"}]},
+    {"ResourceARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0a1b2c3d4e5f60002", "Tags": [{"Key": "Name", "Value": "test-box-old"}, {"Key": "env", "Value": "dev"}]},
+    {"ResourceARN": "arn:aws:ec2:us-west-2:111122223333:instance/i-0a1b2c3d4e5f60003", "Tags": [{"Key": "Name", "Value": "bastion-jump"}, {"Key": "owner", "Value": "hannah.weiss@kestrel.example"}, {"Key": "env", "Value": "prod"}]},
+    {"ResourceARN": "arn:aws:ec2:us-west-2:111122223333:instance/i-0a1b2c3d4e5f60004", "Tags": [{"Key": "Name", "Value": "gpu-experiment"}, {"Key": "owner", "Value": "jonas.weber@kestrel.example"}, {"Key": "env", "Value": "dev"}]},
+    {"ResourceARN": "arn:aws:rds:us-east-1:111122223333:db:analytics-db", "Tags": [{"Key": "owner", "Value": "mei.tanaka@kestrel.example"}, {"Key": "env", "Value": "prod"}, {"Key": "data-class", "Value": "confidential"}]},
+    {"ResourceARN": "arn:aws:rds:us-east-1:111122223333:db:legacy-billing", "Tags": [{"Key": "env", "Value": "prod"}, {"Key": "data-class", "Value": "restricted"}]},
+    {"ResourceARN": "arn:aws:s3:::kestrel-marketing-assets", "Tags": [{"Key": "owner", "Value": "chloe.dubois@kestrel.example"}, {"Key": "env", "Value": "prod"}]},
+    {"ResourceARN": "arn:aws:lambda:us-east-1:111122223333:function:nightly-export", "Tags": [{"Key": "owner", "Value": "data-team"}, {"Key": "env", "Value": "prod"}]},
+    {"ResourceARN": "arn:aws:s3:::kestrel-security-logs", "Tags": [{"Key": "owner", "Value": "omar.haddad@kestrel.example"}, {"Key": "env", "Value": "prod"}, {"Key": "data-class", "Value": "restricted"}]},
+    {"ResourceARN": "arn:aws:lambda:us-east-1:111122223333:function:github-sync", "Tags": [{"Key": "owner", "Value": "daniel.reyes@kestrel.example"}, {"Key": "env", "Value": "prod"}]},
+    {"ResourceARN": "arn:aws:s3:::kestrel-backups", "Tags": [{"Key": "owner", "Value": "ethan.brooks@kestrel.example"}, {"Key": "env", "Value": "prod"}, {"Key": "data-class", "Value": "confidential"}]},
+    {"ResourceARN": "arn:aws:ec2:us-east-1:111122223333:instance/i-0a1b2c3d4e5f60005", "Tags": [{"Key": "Name", "Value": "etl-runner"}, {"Key": "owner", "Value": "noah.fischer@kestrel.example"}, {"Key": "env", "Value": "dev"}]}
+  ]
+}
